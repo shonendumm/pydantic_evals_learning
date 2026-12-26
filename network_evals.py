@@ -9,6 +9,9 @@ def diagnose(symptom: str) -> str:
     if "utilization" in symptom:
         return "Congestion"
 
+    # if "OSPF adjacency down" in symptom:
+    #     return "Routing issue"
+
     return "Unknown"
 
 
